@@ -1,0 +1,7 @@
+messages:
+  register_success: "Registration successful. Use /login <password> to login."
+  login_success: "Login successful."
+  not_registered: "You are not registered. Use /register <password> <confirm>."
+  wrong_password: "Wrong password."
+settings:
+  login_timeout_seconds: 60

@@ -1,0 +1,13 @@
+{
+  "id": "ilogin",
+  "name": "iLogin",
+  "version": "1.0.0",
+  "description": "Simple login/register plugin",
+  "main": "com.ilogin.ILoginPlugin",
+  "authors": ["You"],
+  "dependencies": [],
+  "license": "MIT",
+  "entrypoints": {
+    "main": ["com.ilogin.ILoginPlugin"]
+  }
+}
